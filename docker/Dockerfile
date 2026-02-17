@@ -3,6 +3,7 @@ FROM python:3
 # Set environment variables to prevent Python from writing .pyc files and to ensure stdout/stderr are logged
 ENV PYTHONUNBUFFERED 1
 ENV PYTHONDONTWRITEBYTECODE 1
+ENV PG_PASSWORD=Th1sisatestpassword
 
 # Set the working directory inside the container
 WORKDIR /app
